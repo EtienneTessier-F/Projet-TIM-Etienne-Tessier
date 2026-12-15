@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+    <input type="checkbox" id="indice-apothicaire" class="cache" />
+    <input type="checkbox" id="fiole-valide" class="cache" />
+    <input type="checkbox" id="fiole-invalide" class="cache" />
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 4 / 6</span>
+        <h1>L'Échoppe de l'Apothicaire</h1>
+    </header>
+    
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./Assets/Images/apothicaire.webp"
+                alt="Étagère en bois contenant quatre fioles colorées rouge, bleue, verte et ambrée" class="image-scene" />
+    
+            <div class="panneau-retour erreur-apothicaire">
+                <p>Cette fiole dégage une fumée âcre : ce n'est pas l'antidote.</p>
+                <label for="fiole-invalide" class="btn-secondaire">Reposer la fiole</label>
+            </div>
+    
+            <div class="panneau-retour succes-apothicaire">
+                <p>
+                    <strong>Antidote identifié !</strong> La fiole bleue neutralise la brume devant la porte du beffroi.
+                </p>
+                <a href="./beffroi.html" class="btn-principal">Monter au beffroi</a>
+            </div>
+        </div>
+    
+        <aside class="panneau-quete">
+            <p class="recit">
+                Quatre fioles sont alignées sur l'étagère : Rouge, Bleue, Verte et Ambrée. Une note est posée à côté du
+                mortier :
+            </p>
+            <blockquote class="citation-enigme">
+                « La fiole rouge est un poison. La verte n'est pas à côté de l'ambrée. L'antidote se trouve à droite de la
+                rouge et possède la couleur du ciel nocturne. »
+            </blockquote>
+            <p class="consigne">
+                Quelle fiole contient l'antidote ?
+            </p>
+    
+            <div class="choix-enigme">
+                <label for="fiole-invalide" class="btn-secondaire">Fiole Rouge</label>
+                <label for="fiole-valide" class="btn-secondaire">Fiole Bleue</label>
+                <label for="fiole-invalide" class="btn-secondaire">Fiole Verte</label>
+                <label for="fiole-invalide" class="btn-secondaire">Fiole Ambrée</label>
+            </div>
+    
+            <div class="bloc-indice">
+                <label for="indice-apothicaire" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    La couleur du ciel nocturne est le bleu, et la fiole bleue se trouve juste à droite de la fiole rouge.
+                </p>
+            </div>
+        </aside>
+    </main>
+    
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+    </body>
+    
+    </html>

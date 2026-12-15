@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+    <input type="checkbox" id="indice-donjon" class="cache" />
+    <input type="checkbox" id="sceau-valide" class="cache" />
+    <input type="checkbox" id="sceau-invalide" class="cache" />
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 6 / 6</span>
+        <h1>La Porte Scellée du Donjon</h1>
+    </header>
+
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./Assets/Images/donjon.webp"
+                alt="Lourde porte en chêne renforcée de ferrures au sommet du donjon avec un médaillon gravé"
+                class="image-scene" />
+
+            <div class="panneau-retour erreur-donjon">
+                <p>Les runes du médaillon s'éteignent : ce mot ne brise pas le sortilège.</p>
+                <label for="sceau-invalide" class="btn-secondaire">Réessayer</label>
+            </div>
+
+            <div class="panneau-retour succes-donjon">
+                <p>
+                    <strong>Le sceau du Donjon est brisé !</strong> Le mot <strong>AUBE</strong> dissipe les ténèbres
+                    sur Val-Dornier.
+                </p>
+                <a href="./aube.html" class="btn-principal">Franchir la porte du Donjon</a>
+            </div>
+        </div>
+
+        <aside class="panneau-quete">
+            <p class="recit">
+                Vous faites face à la lourde porte de chêne menant au sommet du donjon. Quatre lettres sont gravées sur
+                le médaillon central :
+            </p>
+            <blockquote class="citation-enigme">
+                « Assemble les initiales de tes découvertes : l'<strong>A</strong>stre du puits,
+                l'<strong>U</strong>tile métal de la forge, le <strong>B</strong>reuvage de l'apothicaire et
+                l'<strong>E</strong>clat du matin qui chasse la brume. »
+            </blockquote>
+            <p class="consigne">
+                Quel est le mot-clé final ?
+            </p>
+
+            <div class="choix-enigme">
+                <label for="sceau-invalide" class="btn-secondaire">OMBR</label>
+                <label for="sceau-invalide" class="btn-secondaire">VENT</label>
+                <label for="sceau-valide" class="btn-secondaire">AUBE</label>
+                <label for="sceau-invalide" class="btn-secondaire">LUNE</label>
+            </div>
+
+            <div class="bloc-indice">
+                <label for="indice-donjon" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    Prenez la première lettre de chaque élément cité : <strong>A</strong> + <strong>U</strong> +
+                    <strong>B</strong> + <strong>E</strong> = <strong>AUBE</strong>.
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+</body>
+
+</html>

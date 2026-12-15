@@ -1,0 +1,67 @@
+<mxfile host="65bd71144e">
+    <diagram id="82e90bSz-L0jYDRvANSH" name="Page-1">
+        <mxGraphModel dx="928" dy="1665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-9" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Accueil&lt;br&gt;(index.html)" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-10" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-2" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-2" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme #1&lt;div&gt;(puits.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="220" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-11" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-3" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-3" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme #2&lt;div&gt;(forge.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="380" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-12" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-18" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme #3&lt;div&gt;(taverne.html)&lt;br&gt;Indice #3&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="540" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-13" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-5" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-5" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme 4&lt;div&gt;(apothicaire.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="540" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-14" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-6" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-6" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme #5&lt;div&gt;(beffroi.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="380" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-15" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-7" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-7" parent="1" style="whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Énigme #6&lt;div&gt;(donjon.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="220" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-16" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-8" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-8" parent="1" style="whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="page de victoire&lt;div&gt;(victoire.html)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-19" edge="1" parent="1" source="btxJ1VTrcT17j2ShaOhu-17" style="edgeStyle=none;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="btxJ1VTrcT17j2ShaOhu-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="btxJ1VTrcT17j2ShaOhu-17" parent="1" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Grimoire d&#39;indices&lt;div&gt;(grimoire.html)&lt;br&gt;(indice secondaire&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="540" y="-40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
