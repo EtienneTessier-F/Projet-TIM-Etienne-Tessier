@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+    <input type="checkbox" id="indice-beffroi" class="cache" />
+    <input type="checkbox" id="heure-valide" class="cache" />
+    <input type="checkbox" id="heure-invalide" class="cache" />
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 5 / 6</span>
+        <h1>L'Horloge du Beffroi</h1>
+    </header>
+
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./Assets/Images/beffroi.webp"
+                alt="Mécanisme interne d'un beffroi médiéval avec rouages en bronze et un cadran astronomique"
+                class="image-scene" />
+
+            <div class="panneau-retour erreur-beffroi">
+                <p>Les rouages bloquent et la cloche reste muette. Ce n'est pas la bonne heure.</p>
+                <label for="heure-invalide" class="btn-secondaire">Réessayer</label>
+            </div>
+
+            <div class="panneau-retour succes-beffroi">
+                <p>
+                    <strong>Le mécanisme s'enclenche !</strong> Trois coups de cloche retentissent et ouvrent l'accès au
+                    Donjon.
+                </p>
+                <a href="./donjon.html" class="btn-principal">Rejoindre le Donjon</a>
+            </div>
+        </div>
+
+        <aside class="panneau-quete">
+            <p class="recit">
+                Au sommet du beffroi, les grands rouages de bronze sont immobilisés. Sous le cadran astronomique, une
+                plaque gravée précise :
+            </p>
+            <blockquote class="citation-enigme">
+                « Quand la grande cloche sonnera trois heures passées de trois quarts d'heure, la grille du Donjon
+                s'ouvrira. »
+            </blockquote>
+            <p class="consigne">
+                Sélectionnez l'heure exacte à régler sur le cadran :
+            </p>
+
+            <div class="choix-enigme">
+                <label for="heure-invalide" class="btn-secondaire">03:15</label>
+                <label for="heure-invalide" class="btn-secondaire">03:30</label>
+                <label for="heure-valide" class="btn-secondaire">03:45</label>
+                <label for="heure-invalide" class="btn-secondaire">04:15</label>
+            </div>
+
+            <div class="bloc-indice">
+                <label for="indice-beffroi" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    Trois quarts d'heure équivalent à 45 minutes. Après 3 heures, l'heure est <code>03:45</code>.
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+</body>
+
+</html>

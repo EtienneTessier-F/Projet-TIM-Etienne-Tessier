@@ -1,0 +1,462 @@
+:root {
+    --fond-sombre: #2C1A0E;
+    --fond-entete: #1B0F08;
+    --fond-parchemin: #F4ECD8;
+    --fond-carte: #FAF6EE;
+    --accent-or: #C88A2E;
+    --accent-or-fonce: #9E691B;
+    --succes-vert: #2E5A36;
+    --erreur-rouge: #8B261D;
+    --texte-encre: #1E1610;
+    --texte-clair: #F4ECD8;
+    --bordure-pierre: #8C7355;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Masque les cases à cocher utilisées pour la logique CSS sans JS */
+.cache {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+body {
+    background-color: var(--fond-sombre);
+    color: var(--texte-clair);
+    font-family: 'Lora', Georgia, serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* En-tête */
+header,
+.entete-scene {
+    background-color: var(--fond-entete);
+    color: var(--texte-clair);
+    padding: 1.5rem 2rem;
+    border-bottom: 3px solid var(--accent-or);
+    text-align: center;
+}
+
+header.banniere-victoire {
+    border-bottom-color: var(--succes-vert);
+}
+
+.sous-titre,
+.progression,
+.etape {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85rem;
+    color: var(--accent-or);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+h1,
+h2 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+h1 {
+    font-size: 1.85rem;
+}
+
+h2 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+    color: var(--fond-sombre);
+}
+
+/* Conteneur principal (accueil, victoire, grimoire) */
+.conteneur-principal {
+    width: 100%;
+    max-width: 820px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--fond-parchemin);
+    color: var(--texte-encre);
+    border: 2px solid var(--bordure-pierre);
+    border-radius: 6px;
+    flex: 1;
+}
+
+.scene-visuelle {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.scene-visuelle img {
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid var(--fond-sombre);
+    display: block;
+}
+
+.narration p {
+    margin-bottom: 1rem;
+    color: var(--texte-encre);
+}
+
+.actions {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #D5C5A5;
+}
+
+/* Conteneur des pages d'énigmes */
+.scene-conteneur {
+    width: 100%;
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 0 1.25rem;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    flex: 1;
+    align-items: start;
+}
+
+/* Image et zones cliquables */
+.cadre-scene {
+    position: relative;
+    border: 3px solid var(--bordure-pierre);
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #120A05;
+}
+
+.image-scene {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.zone-clic {
+    position: absolute;
+    cursor: pointer;
+    border: 2px dashed transparent;
+    border-radius: 50%;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.zone-clic:hover {
+    border-color: var(--accent-or);
+    background-color: rgba(200, 138, 46, 0.22);
+}
+
+/* Positio des pierres sur l'image du puits */
+.zone-pierre-gauche {
+    left: 33%;
+    bottom: 22%;
+    width: 7%;
+    height: 10%;
+}
+
+.zone-pierre-soleil {
+    left: 48%;
+    bottom: 20%;
+    width: 7%;
+    height: 10%;
+}
+
+/* Panneaux de retour (cachés pendnt que la case n'est pas cochée) */
+.panneau-retour {
+    display: none;
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 5px;
+    background-color: rgba(27, 15, 8, 0.95);
+    color: var(--texte-clair);
+    border: 2px solid var(--accent-or);
+}
+
+.erreur-pierre {
+    border-color: var(--erreur-rouge);
+}
+
+.succes-pierre {
+    border-color: var(--succes-vert);
+}
+
+#fausse-pierre:checked ~ .scene-conteneur .erreur-pierre {
+    display: block;
+}
+
+#pierre-soleil:checked ~ .scene-conteneur .succes-pierre {
+    display: block;
+}
+
+/* Colonne de narration et d'énigme */
+.panneau-quete {
+    background-color: var(--fond-parchemin);
+    color: var(--texte-encre);
+    padding: 1.5rem;
+    border-radius: 6px;
+    border: 2px solid var(--bordure-pierre);
+}
+
+.recit,
+.consigne {
+    margin-bottom: 1rem;
+    color: var(--texte-encre);
+}
+
+.citation-enigme,
+blockquote {
+    background-color: var(--fond-carte);
+    color: var(--texte-encre);
+    border-left: 4px solid var(--accent-or);
+    padding: 0.9rem 1.1rem;
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+code {
+    font-family: 'Fira Code', monospace;
+    background-color: #E6DAC0;
+    color: var(--texte-encre);
+    padding: 0.1rem 0.35rem;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+/* Indice contrôlé par case à cocher */
+.bloc-indice {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid #D5C5A5;
+}
+
+.texte-indice {
+    display: none;
+    margin-top: 0.75rem;
+    padding: 0.85rem 1rem;
+    background-color: var(--fond-carte);
+    color: var(--texte-encre);
+    border: 1px solid var(--bordure-pierre);
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+#indice-puits:checked ~ .scene-conteneur .texte-indice {
+    display: block;
+}
+
+/* Boutons et liens */
+.btn-principal,
+.btn-secondaire,
+.btn-indice,
+.bouton-principal {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: 2px solid var(--fond-sombre);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-principal,
+.bouton-principal {
+    background-color: var(--accent-or);
+    color: var(--texte-encre);
+}
+
+.btn-principal:hover,
+.bouton-principal:hover {
+    background-color: var(--accent-or-fonce);
+    color: var(--texte-clair);
+}
+
+.btn-secondaire,
+.btn-indice {
+    background-color: var(--fond-carte);
+    color: var(--texte-encre);
+    font-family: 'Lora', serif;
+}
+
+.btn-secondaire:hover,
+.btn-indice:hover {
+    background-color: #E8DEC8;
+}
+
+/* Pied de page */
+footer,
+.pied-page {
+    background-color: var(--fond-entete);
+    color: #C9B99F;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+footer a,
+.pied-page a {
+    color: var(--accent-or);
+    text-decoration: none;
+}
+
+footer a:hover,
+.pied-page a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 820px) {
+    .scene-conteneur {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .conteneur-principal {
+        margin: 1rem;
+        padding: 1.25rem;
+    }
+
+    h1 {
+        font-size: 1.45rem;
+    }
+}
+
+.choix-enigme {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 1rem 0;
+}
+
+.erreur-code {
+    border-color: var(--erreur-rouge);
+}
+
+.succes-code {
+    border-color: var(--succes-vert);
+}
+
+#code-invalide:checked ~ .scene-conteneur .erreur-code {
+    display: block;
+}
+
+#code-valide:checked ~ .scene-conteneur .succes-code {
+    display: block;
+}
+
+#indice-forge:checked ~ .scene-conteneur .texte-indice {
+    display: block;
+}
+
+#mot-invalide:checked~.scene-conteneur .erreur-taverne {
+    display: block;
+}
+
+#mot-valide:checked~.scene-conteneur .succes-taverne {
+    display: block;
+}
+
+#indice-taverne:checked~.scene-conteneur .texte-indice {
+    display: block;
+}
+
+.choix-enigme {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 1rem 0;
+}
+
+.lien-grimoire {
+    color: var(--accent-or-fonce);
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.lien-grimoire:hover {
+    color: var(--fond-sombre);
+}
+
+
+.cadre-scene {
+    min-height: 280px;
+}
+
+.image-scene {
+    min-height: 280px;
+    color: var(--texte-clair);
+}
+
+.panneau-retour {
+    z-index: 5;
+    background-color: #1b0f08;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.panneau-retour p {
+    color: var(--texte-clair);
+}
+
+.erreur-pierre,
+.erreur-code,
+.erreur-taverne,
+.erreur-apothicaire,
+.erreur-beffroi,
+.erreur-donjon {
+    border-color: var(--erreur-rouge);
+}
+
+.succes-pierre,
+.succes-code,
+.succes-taverne,
+.succes-apothicaire,
+.succes-beffroi,
+.succes-donjon {
+    border-color: var(--succes-vert);
+}
+
+
+#fausse-pierre:checked~.scene-conteneur .erreur-pierre,
+#code-invalide:checked~.scene-conteneur .erreur-code,
+#mot-invalide:checked~.scene-conteneur .erreur-taverne,
+#fiole-invalide:checked~.scene-conteneur .erreur-apothicaire,
+#heure-invalide:checked~.scene-conteneur .erreur-beffroi,
+#sceau-invalide:checked~.scene-conteneur .erreur-donjon {
+    display: block;
+}
+
+
+#pierre-soleil:checked~.scene-conteneur .succes-pierre,
+#code-valide:checked~.scene-conteneur .succes-code,
+#mot-valide:checked~.scene-conteneur .succes-taverne,
+#fiole-valide:checked~.scene-conteneur .succes-apothicaire,
+#heure-valide:checked~.scene-conteneur .succes-beffroi,
+#sceau-valide:checked~.scene-conteneur .succes-donjon {
+    display: block;
+}
+
+
+#indice-puits:checked~.scene-conteneur .texte-indice,
+#indice-forge:checked~.scene-conteneur .texte-indice,
+#indice-taverne:checked~.scene-conteneur .texte-indice,
+#indice-apothicaire:checked~.scene-conteneur .texte-indice,
+#indice-beffroi:checked~.scene-conteneur .texte-indice,
+#indice-donjon:checked~.scene-conteneur .texte-indice {
+    display: block;
+}

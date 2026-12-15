@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+    <input type="checkbox" id="indice-taverne" class="cache" />
+    <input type="checkbox" id="mot-valide" class="cache" />
+    <input type="checkbox" id="mot-invalide" class="cache" />
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 3 / 6</span>
+        <h1>La Taverne du Sanglier d'Or</h1>
+    </header>
+
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./Assets/Images/taverne.webp"
+                alt="Salle commune d'une taverne médiévale avec tables en chêne et un vieux grimoire posé sur le comptoir"
+                class="image-scene" />
+
+            <div class="panneau-retour erreur-taverne">
+                <p>La serrure de l'arrière-salle cliquette mais refuse ce mot de passe.</p>
+                <label for="mot-invalide" class="btn-secondaire">Réessayer</label>
+            </div>
+
+            <div class="panneau-retour succes-taverne">
+                <p>
+                    <strong>Passage ouvert !</strong> Le verrou cède et dévoile le couloir menant chez l'apothicaire.
+                </p>
+                <a href="./apothicaire.html" class="btn-principal">Entrer chez l'apothicaire</a>
+            </div>
+        </div>
+
+        <aside class="panneau-quete">
+            <p class="recit">
+                À l'intérieur de la taverne, les chopes sont encore pleines. Un message est cloué sur la porte de
+                l'arrière-salle :
+            </p>
+            <blockquote class="citation-enigme">
+                « Consulte le grimoire posé sur le comptoir et choisis le nom en trois lettres de la fleur royale qui
+                protège le passage. »
+            </blockquote>
+            <p class="consigne">
+                <a href="./grimoire.html" target="_blank" rel="noopener noreferrer" class="lien-grimoire">
+                    Ouvrir le vieux grimoire sur le comptoir
+                </a>
+            </p>
+
+            <div class="choix-enigme">
+                <label for="mot-invalide" class="btn-secondaire">PIN</label>
+                <label for="mot-valide" class="btn-secondaire">LYS</label>
+                <label for="mot-invalide" class="btn-secondaire">ORI</label>
+                <label for="mot-invalide" class="btn-secondaire">VAL</label>
+            </div>
+
+            <div class="bloc-indice">
+                <label for="indice-taverne" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    Feuilletez le grimoire : la fleur royale à trois lettres inscrite sur les bannières est le
+                    <strong>LYS</strong>.
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+
+    <!-- Cases à cocher cachées (toujours avant les éléments ciblés en CSS) -->
+    <input type="checkbox" id="indice-puits" class="cache">
+    <input type="checkbox" id="pierre-soleil" class="cache">
+    <input type="checkbox" id="fausse-pierre" class="cache">
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 1 / 6</span>
+        <h1>Le Puits de la Place Centrale</h1>
+    </header>
+
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./assets/images/puits.webp" alt="Vieux puits en pierre moussue sur la place embrumée avec des pierres gravées autour de la margelle" class="image-scene">
+
+            <!-- Zones cliquables positionnées sur le puit -->
+            <label for="fausse-pierre" class="zone-clic zone-pierre-gauche" title="Examiner la pierre à gauche"></label>
+            <label for="pierre-soleil" class="zone-clic zone-pierre-soleil" title="Examiner la pierre près du seau"></label>
+
+            <!-- Message d'erreur si la mauvaise pierre est cliqué -->
+            <div class="panneau-retour erreur-pierre">
+                <p>Cette pierre porte une rune effacée qui ne réagit pas au soleil levant.</p>
+                <label for="fausse-pierre" class="btn-secondaire">Continuer l'inspection</label>
+            </div>
+
+            <!-- Panneau débloqué lorsque la bonne pierre (le soleil) est sélectionnée -->
+            <div class="panneau-retour succes-pierre">
+                <p><strong>Sceau du Puits brisé !</strong> La gravure du soleil s'illumine et libère le passage vers la forge.</p>
+                <a href="./forge.html" class="btn-principal">Aller vers la forge</a>
+            </div>
+        </div>
+
+        <aside class="panneau-quete">
+            <p class="recit">
+                La brume étouffe la place du marché. Sur la margelle du vieux puits, une inscription indique :
+            </p>
+            <blockquote class="citation-enigme">
+                « Seule la pierre qui salue le soleil levant ouvre la voie vers l'enclume. »
+            </blockquote>
+            <p class="consigne">
+                Cliquez directement sur la bonne pierre gravée autour du puits dans l'image.
+            </p>
+
+            <div class="bloc-indice">
+                <label for="indice-puits" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    Regardez sur la margelle près du seau en bois : la pierre gravée d'un soleil rayonnant est la bonne.
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>

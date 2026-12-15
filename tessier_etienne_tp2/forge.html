@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Ombres de Val-Dornier - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="page-enigme">
+
+    <input type="checkbox" id="indice-forge" class="cache">
+    <input type="checkbox" id="code-valide" class="cache">
+    <input type="checkbox" id="code-invalide" class="cache">
+
+    <header class="entete-scene">
+        <span class="etape">Énigme 2 / 6</span>
+        <h1>La Forge du Maître Ferronnier</h1>
+    </header>
+
+    <main class="scene-conteneur">
+        <div class="cadre-scene">
+            <img src="./Assets/Images/forge.webp" alt="Intérieur de la forge médiévale avec une enclume et un coffre verrouillé par un cadenas" class="image-scene">
+
+            <div class="panneau-retour erreur-code">
+                <p>Le cadenas grince et reste bloqué. Ce n'est pas la bonne combinaison.</p>
+                <label for="code-invalide" class="btn-secondaire">Réessayer</label>
+            </div>
+
+            <div class="panneau-retour succes-code">
+                <p><strong>Cadenas déverrouillé !</strong> Le coffre s'ouvre et révèle le passage vers la taverne.</p>
+                <a href="./taverne.html" class="btn-principal">Aller à la taverne</a>
+            </div>
+        </div>
+
+        <aside class="panneau-quete">
+            <p class="recit">
+                Le foyer de la forge rougeoie encore malgré l'absence du forgeron. Sur l'établi repose un parchemin à côté d'un coffre en fer :
+            </p>
+            <blockquote class="citation-enigme">
+                « Pour forger la clé du quartier bas, assemble l'année du grand traité : 12 centaines, ajoutées à 25 dizaines, plus le triple de 6. »
+            </blockquote>
+            <p class="consigne">
+                Sélectionnez la combinaison exacte pour faire sauter le cadenas :
+            </p>
+
+            <div class="choix-enigme">
+                <label for="code-invalide" class="btn-secondaire">1258</label>
+                <label for="code-invalide" class="btn-secondaire">1458</label>
+                <label for="code-valide" class="btn-secondaire">1468</label>
+                <label for="code-invalide" class="btn-secondaire">1518</label>
+            </div>
+
+            <div class="bloc-indice">
+                <label for="indice-forge" class="btn-indice">Afficher / masquer l'indice</label>
+                <p class="texte-indice">
+                    Calculez (12 x 100) + (25 x 10) + (3 x 6) = 1200 + 250 + 18.
+                </p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pied-page">
+        <a href="./index.html">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>
